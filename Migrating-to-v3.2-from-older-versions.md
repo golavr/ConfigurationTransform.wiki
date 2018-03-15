@@ -8,7 +8,7 @@ In v3.2 i made some breaking changes to csproj file format, as suggested in issu
 <Target Name="TransformConfig" AfterTargets="AfterCompile" ... ><br/>
 <Target Name="CopyTransformedConfig" AfterTargets="AfterPublish" ... ><br/>
 
-In case you have used this extension prior to v3.2, the following steps are required before using v3.2:<br/>
+In case you have used this extension prior to v3.2 the following steps are required before using v3.2:<br/>
 
 - Remove using new(v3.2) project menu command:
   - Right click on project in solution explorer.
