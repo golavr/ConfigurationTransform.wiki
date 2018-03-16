@@ -1,4 +1,4 @@
-In v3.2 i made some breaking changes to csproj file format, as suggested in issue [#1](https://github.com/golavr/ConfigurationTransform/issues/1) by @eclaus.<br/><br/>
+In v3.2 i made some breaking changes to csproj file format as suggested in issue [#1](https://github.com/golavr/ConfigurationTransform/issues/1) by @eclaus.<br/><br/>
 
 **Before**<br/>
 <Target Name="AfterCompile" ... ><br/>
