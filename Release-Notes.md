@@ -1,3 +1,7 @@
+## v3.2
+Add VS2019 support
+
+***
 ## v3.3
 Happy to say that this release is totally based on community issues and fixes
 
